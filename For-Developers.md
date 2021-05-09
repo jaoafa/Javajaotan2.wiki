@@ -10,5 +10,5 @@
 4. 開発を行う
 5. ローカルテストサーバを利用する場合: [ローカルサーバの初期設定を実施する](First-Setting-Local-Test-Server)
 5. ローカルテストサーバまたは ZakuroHat テストサーバを利用して動作確認を行う
-6. [InteliJ IDEA上でコミット・プッシュする](Git-Commit-For-InteliJ-IDEA)
+6. [InteliJ IDEA 上でコミット・プッシュする](Git-Commit-For-InteliJ-IDEA)
 7. [プルリクエストを送信する](Pull-Request)
