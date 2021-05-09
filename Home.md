@@ -1,1 +1,6 @@
-Welcome to the Javajaotan2 wiki!
+Javajaotan2 の Wiki へようこそ。
+
+タイトルがそのまま URL になってしまう影響上、タイトルが全て英語で記載されていますが本文は日本語で解説していますので安心してください。
+
+- [利用者向け](For-Users): Javajaotan2 を利用している方でバグ報告や要望を送りたい方はこちらをご覧ください
+- [開発者向け](For-Developers): Javajaotan2 の開発に参加したい方はこちらをご覧ください
