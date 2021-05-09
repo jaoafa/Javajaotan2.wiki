@@ -9,7 +9,7 @@
 ★がついている項目は、二度目以降も行う必要がある項目です。
 
 1. [InteliJ IDEA Community をインストールする](https://github.com/jaoafa/MyMaid4/wiki/Install-InteliJ-IDEA-Community)
-2. [開発するための初期設定を行う](https://github.com/jaoafa/MyMaid4/wiki/Initial-Development-Settings)
+2. [開発するための初期設定を行う](Initial-Development-Settings)
 3. 開発者向けの基本資料 [CONTRIBUTING](https://github.com/jaoafa/Javajaotan2/blob/master/CONTRIBUTING.md) を読む
 4. ★開発を行う
 5. ★動作確認を行う
