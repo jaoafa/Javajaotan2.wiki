@@ -7,7 +7,7 @@
 一部の記事は MyMaid4 の記事ですが、適当に読み替えてください (`jaoafa/MyMaid4` を `jaoafa/Javajaotan2` ・ `com.jaoafa.mymaid4` を `com.jaoafa.javajaotan2` に読み替えるなど)
 
 1. [InteliJ IDEA Community をインストールする](https://github.com/jaoafa/MyMaid4/wiki/Install-InteliJ-IDEA-Community)
-2. [Javaaotan2 を開発するための初期設定を行う](https://github.com/jaoafa/MyMaid4/wiki/Initial-MyMaid4-Development-Settings)
+2. [開発するための初期設定を行う](https://github.com/jaoafa/MyMaid4/wiki/Initial-MyMaid4-Development-Settings)
 3. 開発者向けの基本資料 [CONTRIBUTING](https://github.com/jaoafa/Javajaotan2/blob/master/CONTRIBUTING.md) を読む
 4. 開発を行う
 5. 動作確認を行う
