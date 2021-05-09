@@ -11,7 +11,7 @@
 1. [InteliJ IDEA Community をインストールする](https://github.com/jaoafa/MyMaid4/wiki/Install-InteliJ-IDEA-Community)
 2. [開発するための初期設定を行う](Initial-Development-Settings)
 3. 開発者向けの基本資料 [CONTRIBUTING](https://github.com/jaoafa/Javajaotan2/blob/master/CONTRIBUTING.md) を読む
-4. ★開発を行う
+4. ★開発を行う: [開発を行うにあたって](In-Developing)
 5. ★動作確認を行う
    - ローカルテストサーバを利用する場合: [ローカルサーバの初期設定を実施する](First-Setting-Local-Test-Server)
    - ZakuroHat テストサーバを利用する場合: [ZakuroHat でテストする](Test-with-ZakuroHat)
