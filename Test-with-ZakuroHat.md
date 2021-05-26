@@ -1,0 +1,3 @@
+1. jMS Gamers Club のどこかのチャンネルで、 `/beta <Owner> <Repo> <Branch>` (例: `/beta jaoafa MyMaid4 master`) と実行する
+2. ビルドが成功し、Betaが起動するのを待つ
+3. 実際にコマンドを実行し、動作テストをする
